@@ -7,6 +7,12 @@ proxies:
     password: "REPLACE_WITH_RANDOM_PASSWORD"
     udp: true
 
+proxy-groups:
+  - name: USA
+    type: select
+    proxies:
+      - My-Shadowsocks
+
 rules:
-  - MATCH,My-Shadowsocks
+  - MATCH,USA
 
