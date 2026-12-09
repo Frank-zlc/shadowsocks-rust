@@ -1,0 +1,12 @@
+proxies:
+  - name: "My-Shadowsocks"
+    type: ss
+    server: "replace-with-server-host.example"
+    port: 8388
+    cipher: aes-256-gcm
+    password: "REPLACE_WITH_RANDOM_PASSWORD"
+    udp: true
+
+rules:
+  - MATCH,My-Shadowsocks
+
